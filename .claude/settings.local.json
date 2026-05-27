@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew --version)",
+      "Read(//Users/mymac/**)",
+      "Bash(zsh --version)",
+      "Bash(mkdir -p ~/Library/Fonts)",
+      "Bash(curl -fLo ~/Library/Fonts/MesloLGS-NF-Regular.ttf \"https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Regular.ttf\")",
+      "Bash(curl -fLo ~/Library/Fonts/MesloLGS-NF-Bold.ttf \"https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Bold.ttf\")",
+      "Bash(curl -fLo ~/Library/Fonts/MesloLGS-NF-Italic.ttf \"https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Italic.ttf\")",
+      "Bash(curl -fLo ~/Library/Fonts/MesloLGS-NF-BoldItalic.ttf \"https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Bold%20Italic.ttf\")"
+    ]
+  }
+}
