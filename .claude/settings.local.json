@@ -14,7 +14,12 @@
       "Bash(git push *)",
       "Bash(git add *)",
       "Bash(git rm *)",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(git -C /Users/mymac/Desktop/vibe_study_01 remote -v)",
+      "Bash(git -C /Users/mymac/Desktop/vibe_study_01 status)",
+      "Bash(git -C /Users/mymac/Desktop/vibe_study_01 diff --stat)"
     ]
   }
 }
